@@ -1,4 +1,5 @@
-PROGRAMS ARE FROM https://github.com/gsaxena78/practical-python
-THIS HAS BEEN FORKED FROM DAVID BEAZLEY'S COURSE.
-ALL WORK WILL BE DONE IN /Work folder. 
+1. PROGRAMS ARE FROM https://github.com/gsaxena78/practical-python
+2. THIS HAS BEEN FORKED FROM DAVID BEAZLEY'S COURSE.
+3. ALL WORK WILL BE DONE IN /Work folder. 
+4. HAS BEEN CLONED ON HOME MAC + OFFICE MAC
 
